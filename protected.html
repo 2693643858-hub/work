@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>受保护工作台 | XU//GAMEDEV</title>
+    <meta name="description" content="受 Supabase Auth 保护的游戏开发作品集工作台。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-route="protected">
+    <canvas id="particle-field" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="返回首页">
+          <span class="brand-mark"></span>
+          <span>XU//GAMEDEV</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="index.html#games">作品</a>
+          <a href="index.html#videos">视频</a>
+          <a href="index.html#webgl">图形学</a>
+          <a href="protected.html" class="is-active">控制台</a>
+        </nav>
+        <button class="icon-button" type="button" data-sign-out aria-label="退出登录">
+          <span aria-hidden="true">×</span>
+        </button>
+      </header>
+
+      <main class="protected-main">
+        <section class="hero-section compact-hero" aria-labelledby="protected-title">
+          <div class="hero-media" aria-hidden="true">
+            <img src="assets/hero-cyber-anime.png" alt="" />
+          </div>
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-content">
+            <p class="eyebrow">Authenticated Studio</p>
+            <h1 id="protected-title">受保护工作台</h1>
+            <p class="hero-copy">当前登录：<strong data-auth-email>验证中...</strong></p>
+            <div class="hero-actions">
+              <a class="primary-action" href="index.html#games">查看公开作品</a>
+              <button class="secondary-action" type="button" data-sign-out>退出登录</button>
+            </div>
+            <p class="auth-message" data-auth-message></p>
+          </div>
+          <aside class="hero-panel" aria-label="权限状态">
+            <div class="panel-row">
+              <span>Route</span>
+              <strong>Protected</strong>
+            </div>
+            <div class="panel-row">
+              <span>Auth</span>
+              <strong>Supabase</strong>
+            </div>
+            <div class="panel-row">
+              <span>Session</span>
+              <strong>Client Guard</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section-band" aria-labelledby="studio-title">
+          <div class="section-heading">
+            <p class="eyebrow">Private Preview</p>
+            <h2 id="studio-title">项目工作台</h2>
+            <p>这里已经接入登录守卫，可继续扩展成私密作品预览、下载链接、项目状态看板或 Supabase 数据表内容。</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-image media-frame">
+                <img src="assets/project-neon-rift.png" alt="Neon Rift 项目概念图" />
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-kicker">Private Build</p>
+                  <h3>内部演示入口</h3>
+                </div>
+                <p>登录后可见的专属区域，适合放置未公开 Demo、团队评审链接和版本说明。</p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-image media-frame">
+                <img src="assets/project-vfx-bloom.png" alt="特效项目概念图" />
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-kicker">Secure Notes</p>
+                  <h3>项目资料</h3>
+                </div>
+                <p>后续可以连接 Supabase 表，并通过 RLS 按用户身份控制资料读取权限。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
