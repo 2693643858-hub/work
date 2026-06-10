@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>徐昕辉 | 游戏开发个人作品集</title>
+    <meta
+      name="description"
+      content="徐昕辉的游戏开发、Unity、UE5、WebGL 图形学与三维建模作品集。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-field" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="返回首页">
+          <span class="brand-mark"></span>
+          <span>XU//GAMEDEV</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#games">作品</a>
+          <a href="#videos">视频</a>
+          <a href="#webgl">图形学</a>
+          <a href="#archive">归档</a>
+          <a href="#contact">联系</a>
+          <a href="auth.html" data-auth-link>登录</a>
+        </nav>
+        <a class="icon-button" href="auth.html" aria-label="登录">
+          <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero-section" aria-labelledby="hero-title">
+          <div class="hero-media" aria-hidden="true">
+            <img src="assets/hero-cyber-anime.png" alt="" />
+          </div>
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-content">
+            <p class="eyebrow">Game Developer / Technical Artist</p>
+            <h1 id="hero-title">徐昕辉</h1>
+            <p class="hero-copy">
+              Unity、UE5、WebGL 图形学与三维建模作品集。这里展示的素材来自本地项目文件夹，视频保留原演示，静态作品使用截图呈现。
+            </p>
+            <div class="hero-actions" aria-label="作品集操作">
+              <a class="primary-action" href="#games">查看作品</a>
+              <a class="secondary-action" href="#videos">演示视频</a>
+            </div>
+          </div>
+          <aside class="hero-panel" aria-label="开发方向">
+            <div class="panel-row">
+              <span>Engine</span>
+              <strong>UE5 / Unity</strong>
+            </div>
+            <div class="panel-row">
+              <span>Focus</span>
+              <strong>Gameplay + 3D</strong>
+            </div>
+            <div class="panel-row">
+              <span>Stack</span>
+              <strong>C# / WebGL / Maya</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section-band" id="games" aria-labelledby="games-title">
+          <div class="section-heading">
+            <p class="eyebrow">Selected Works</p>
+            <h2 id="games-title">真实项目与课程作品展示。</h2>
+            <p>
+              已从你的文件夹中筛选可直接展示的游戏、图形学和三维建模作品；原文件未被修改，仅复制媒体或生成截图。
+            </p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card feature-card">
+              <div class="project-image media-frame">
+                <video src="assets/works/ue5-midterm-demo.mp4" poster="assets/works/ue5-midterm-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-kicker">UE5 Midterm Demo</p>
+                  <h3>虚幻引擎期中演示</h3>
+                </div>
+                <p>
+                  UE5 课程期中作业演示视频，作为作品集的主展示项目保留原视频播放。
+                </p>
+                <div class="tag-row" aria-label="UE5 tags">
+                  <span>UE5</span>
+                  <span>演示视频</span>
+                  <span>期中作业</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image media-frame">
+                <video src="assets/works/unity-maze-demo.mp4" poster="assets/works/unity-maze-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-kicker">Unity Gameplay</p>
+                  <h3>迷宫实验演示</h3>
+                </div>
+                <p>
+                  Unity 实验项目视频，展示关卡、交互和运行效果，适合作为游戏开发能力补充。
+                </p>
+                <div class="tag-row" aria-label="Unity maze tags">
+                  <span>Unity</span>
+                  <span>C#</span>
+                  <span>关卡演示</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="vfx-section" id="videos" aria-labelledby="videos-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Video Reels</p>
+            <h2 id="videos-title">本地项目视频直出播放。</h2>
+          </div>
+          <div class="reel-grid">
+            <article class="media-card wide">
+              <div class="media-frame">
+                <video src="assets/works/maya-final-modeling-demo.mp4" poster="assets/works/maya-final-modeling-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Maya Final Work</p>
+                <h3>三维建模期末作品</h3>
+                <p>三维建模期末作品演示视频，保留原视频文件展示。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-lab3-demo-a.mp4" poster="assets/works/unity-lab3-demo-a-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Lab 03</p>
+                <h3>实验三演示</h3>
+                <p>Unity 课程实验运行视频。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-lab2-demo.mp4" poster="assets/works/unity-lab2-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Lab 02</p>
+                <h3>实验二演示</h3>
+                <p>Unity 基础交互或场景实验视频。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-assignment1-demo.mp4" poster="assets/works/unity-assignment1-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Assignment</p>
+                <h3>作业一演示</h3>
+                <p>Unity 作业运行视频。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/maya-modeling-assignment-demo.mp4" poster="assets/works/maya-modeling-assignment-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Maya Modeling</p>
+                <h3>三维建模作业</h3>
+                <p>Maya 建模作业视频展示。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band" id="webgl" aria-labelledby="webgl-title">
+          <div class="section-heading">
+            <p class="eyebrow">Computer Graphics</p>
+            <h2 id="webgl-title">WebGL / Three.js 图形学实验截图。</h2>
+            <p>
+              这些截图由浏览器直接打开原始项目页面后生成，保留原页面视觉，不修改项目源码。
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/webgl-solar-system.png" alt="太阳系模型 WebGL 截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Three.js</p>
+                <h3>太阳系模型</h3>
+                <p>行星公转、自转、拾取与轨道控制实验。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/webgl-magic-circle.png" alt="魔法阵区域光 WebGL 截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Lighting</p>
+                <h3>魔法阵区域光</h3>
+                <p>区域光、旋转发光和 Phong 光影效果。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/webgl-metal-subtitle.png" alt="金属字幕与车削曲面 WebGL 截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Geometry</p>
+                <h3>金属字幕与车削曲面</h3>
+                <p>金属材质、字幕光效和 LatheGeometry 曲面。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/webgl-gui-scene.png" alt="Three.js GUI 三维场景截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Tools</p>
+                <h3>GUI 三维场景</h3>
+                <p>动态建模、光源控制和基础图形编辑实验。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/webgl-cube.png" alt="WebGL 方块动画截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Raw WebGL</p>
+                <h3>方块平移旋转动画</h3>
+                <p>原生 WebGL 着色器绘制、位移、旋转与动态变色。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="vfx-section" id="archive" aria-labelledby="archive-title">
+          <div class="section-heading">
+            <p class="eyebrow">More Experiments</p>
+            <h2 id="archive-title">更多实验与项目运行记录。</h2>
+            <p>
+              这部分作为作品集归档区，收纳剩余可展示的 Unity 作业、实验视频和 Python 期末项目运行视频。
+            </p>
+          </div>
+          <div class="reel-grid compact-reel">
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-lab1-demo.mp4" poster="assets/works/unity-lab1-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Lab 01</p>
+                <h3>实验一演示</h3>
+                <p>Unity 实验一运行记录。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-lab3-demo-b.mp4" poster="assets/works/unity-lab3-demo-b-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Lab 03</p>
+                <h3>实验三补充演示</h3>
+                <p>同一实验的另一段运行展示。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-assignment3-demo-a.mp4" poster="assets/works/unity-assignment3-demo-a-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Assignment 03</p>
+                <h3>作业三演示 A</h3>
+                <p>Unity 作业三第一段演示视频。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <video src="assets/works/unity-assignment3-demo-b.mp4" poster="assets/works/unity-assignment3-demo-b-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Assignment 03</p>
+                <h3>作业三演示 B</h3>
+                <p>Unity 作业三第二段演示视频。</p>
+              </div>
+            </article>
+            <article class="media-card wide">
+              <div class="media-frame">
+                <video src="assets/works/python-final-project-demo.mp4" poster="assets/works/python-final-project-demo-poster.png" controls preload="metadata"></video>
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Python Final Project</p>
+                <h3>Python 期末项目运行视频</h3>
+                <p>非游戏但可展示项目实现与运行效果，作为综合开发能力补充。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="process-section" aria-labelledby="art-title">
+          <div class="section-heading">
+            <p class="eyebrow">3D / Scene Art</p>
+            <h2 id="art-title">建模、场景与视觉素材。</h2>
+            <p>
+              静态作品使用原截图/渲染图副本展示，适合作为游戏场景与美术能力补充。
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/car-game-keyart.png" alt="赛车游戏速度与激情视觉图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Car Game</p>
+                <h3>赛车游戏视觉图</h3>
+                <p>短学期实践赛车项目视觉素材。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/unity-interior-scene.png" alt="Unity 室内场景截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Unity Scene</p>
+                <h3>室内场景搭建</h3>
+                <p>Unity 场景布局、灯光和空间搭建截图。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/maya-campus-overview.jpg" alt="Maya 场景整体渲染截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Maya</p>
+                <h3>三维场景整体渲染</h3>
+                <p>三维建模短学期场景渲染图。</p>
+              </div>
+            </article>
+            <article class="media-card">
+              <div class="media-frame">
+                <img src="assets/works/maya-wood-props.jpg" alt="Maya 木质道具建模截图" />
+              </div>
+              <div class="media-copy">
+                <p class="project-kicker">Maya Props</p>
+                <h3>木质道具建模</h3>
+                <p>材质、道具组合与基础建模练习。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+          <div class="contact-copy">
+            <p class="eyebrow">Portfolio Ready</p>
+            <h2 id="contact-title">可继续补充更多项目。</h2>
+            <p>
+              当前页面已接入本地作品文件夹里的可展示媒体；后续可以继续替换名称、补充项目说明或增加下载链接。
+            </p>
+          </div>
+          <div class="contact-links" aria-label="作品集链接">
+            <a href="#games">作品</a>
+            <a href="#videos">视频</a>
+            <a href="#webgl">图形学</a>
+            <a href="#archive">归档</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
